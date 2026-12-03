@@ -1,6 +1,6 @@
 # Sumi 墨
 
-**A drawing app for manga, webtoons and comics — with 3D backgrounds you describe in plain words.**
+**A drawing app for manga, webtoons and comics, with 3D backgrounds you describe in plain words.**
 
 Sumi is a Windows desktop app for drawing comics from first sketch to finished episode. It combines a full painting app (brushes, layers, vector panels, speech bubbles, screen tones) with a 3D toolkit: posable characters, a 3D object library, and backgrounds generated from a short description and rendered in a webtoon style.
 
@@ -17,7 +17,7 @@ Go to **[Releases](../../releases)** and download `Installer_Sumi.exe` (Windows 
 | System | Windows 10 or 11, 64-bit |
 | Disk space | 1 to 2 GB |
 | Internet | Not needed to install or draw (only for the optional AI features) |
-| Graphics card | Not required — 3D rendering runs on the CPU |
+| Graphics card | Not required, 3D rendering runs on the CPU |
 | Pen tablet | Any tablet with Windows Ink (pressure supported), WinTab as a fallback |
 
 ### Install
@@ -62,7 +62,7 @@ Go to **[Releases](../../releases)** and download `Installer_Sumi.exe` (Windows 
 - Webtoon rendering: painted materials, cast shadows, line art, deep blacks, light and colour grading, 14 moods (day, dawn, sunset, night, rain, snow, fire, magic, underground…) and effects (dust, embers, particles, speed lines, impact).
 - Styles: colour webtoon, grey manga, lines only, cast shadows, and variants (action, bright, fantasy, manhua, dark, cinema, murim…).
 - Backgrounds can be split into editable layers (lines, shadows, light, fog…).
-- **The AI only builds backgrounds — it never draws characters.** Characters stay yours (or posable 3D models you control).
+- **The AI only builds backgrounds. It never draws characters.** Characters stay yours (or posable 3D models you control).
 
 ### Animation
 - Frame-by-frame animation with onion skin, 3D pose keyframes, camera moves, GIF and MP4 export.
