@@ -52,7 +52,7 @@ Go to **[Releases](../../releases)** and download `Installer_Sumi.exe` (Windows 
 - Text layers per language (for example French / English / Japanese) switchable in one click.
 
 ### 3D
-- **Posable 3D characters**: drag hands and feet, rotate joints, keep feet planted, poses, hand poses, expressions.
+- **Posable 3D characters**: drag hands and feet, rotate joints, keep feet planted, more than 110 ready poses in six families, hand poses, expressions.
 - Body templates by **style** (shōnen, seinen, murim, shōjo, manhwa, isekai, chibi…), gender, age and build, with sculpted body shapes (muscles, curves, slim, broad shoulders, hips) and sliders.
 - **3D object library** with previews, random variations, and import of your own models (`.glb`, `.gltf`, `.fbx`, `.obj`, `.stl`, `.ply`, `.blend`).
 - "Draw over" mode: use a 3D model as a reference under your own lines.
@@ -60,7 +60,7 @@ Go to **[Releases](../../releases)** and download `Installer_Sumi.exe` (Windows 
 ### 3D backgrounds from a description (optional AI)
 - Select a panel, describe the place ("a quiet café at noon, seen from the counter"), and Sumi builds the scene and renders it in the panel.
 - Webtoon rendering: painted materials, cast shadows, line art, deep blacks, light and colour grading, 14 moods (day, dawn, sunset, night, rain, snow, fire, magic, underground…) and effects (dust, embers, particles, speed lines, impact).
-- Styles: colour webtoon, grey manga, lines only, cast shadows, and variants (action, bright, fantasy, manhua, dark, cinema, murim…).
+- Styles: colour webtoon, grey manga, lines only, cast shadows, and variants (action, bright, fantasy, manhua, dark, cinema, murim…), plus six rendering families: anime, aesthetic, semi-realistic, realistic, painted and pencil drawing.
 - Backgrounds can be split into editable layers (lines, shadows, light, fog…).
 - **The AI only builds backgrounds. It never draws characters.** Characters stay yours (or posable 3D models you control).
 
