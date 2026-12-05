@@ -37,8 +37,8 @@ Go to **[Releases](../../releases)** and download `Installer_Sumi.exe` (Windows 
 ## Features
 
 ### Drawing
-- Pressure-sensitive brushes (pencils, pens, markers, airbrush, watercolour, effects), brush manager with size, opacity, spacing, texture, stabilisation and **anti-aliasing** levels (none / weak / medium / strong). Import `.abr` brushes.
-- Layers, folders, clipping, alpha lock, blend modes, layer effects, 23 adjustment filters, masks.
+- Pressure-sensitive brushes (pencils, pens, markers, airbrush, watercolour, effects), brush manager with size, opacity, spacing, texture, stabilisation and **anti-aliasing** levels (none / weak / medium / strong). Pen pressure set with a draggable curve. Import `.abr` brushes.
+- Layers, folders, clipping, alpha lock, blend modes, masks, 23 adjustment filters. Every layer type from one menu: pixel, vector, fill, gradient, screentone, texture, effect lines (speed lines, focus lines, flashes), correction layers. Layer effects (border, shadow, glow, blur, layer color, screentone…) switched on with one click.
 - Selections (rectangle, lasso, magic wand), free transform (Ctrl+T), mesh warp, symmetry, perspective rulers.
 - Screen tones (type, density, angle) and conversion of greys to tones.
 - Colour wheel and colour sets.
