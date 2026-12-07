@@ -1,5 +1,15 @@
 # Changelog
 
+## v24 (December 2026)
+- Clip Studio style sub-tools for fill (other layers, enclose and fill, close gaps, reference and draft layers), selection (rectangle, ellipse, polyline, add/subtract/intersect), eyedropper, gradient, shapes, eraser and blender.
+- Vector strokes with editable control points, a vector eraser that cuts up to the intersection, and Smooth, Uniform pressure and Thin ends buttons.
+- Liquify on vector layers (strokes stay vector).
+- Layers can be dragged with the pen in the layer list.
+- Pen pressure follows your own curve and tablet driver; automatic adjustment is now optional.
+- Mouse wheel zooms on the cursor; the page stays visible while zooming out or resizing.
+- PSD export includes the paper layer and keeps pass-through folders, so it opens in Clip Studio as in Sumi.
+- Saving at the root of a drive works again; saving is silent.
+
 ## v23 (December 2026)
 - New layer menu with every layer type in one place: pixel, vector, folder, fill, gradient, screentone, texture, effect lines (speed lines, focus lines, flashes, explosion, light rays, rain), correction layers and 3D models, plus a **New layer (advanced)** dialog (name, type, blending, opacity, clipping).
 - Layer properties reworked: an **Effect** row at the top where each effect is switched on with one click; only active effects show their settings. Opening the properties is now always visible.
