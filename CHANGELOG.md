@@ -1,5 +1,14 @@
 # Changelog
 
+## v25 (December 2026)
+- Chapters: split a work into chapters, cut a chapter at a page, join another work as a chapter.
+- Brushes imported from Clip Studio keep their own pressure curves for size and density, applied in the same order as Clip Studio.
+- The Pen and cursor test area draws with your real brush and its on-screen size, exactly like the page.
+- New Like in Clip Studio button to copy your Clip Studio pressure curve.
+- Pressure to size and Pressure to opacity work for every brush; opacity is applied per stroke; settings are remembered per brush.
+- Safer saving on aging disks: no 2 GB limit, recovery from backup copies, unreadable layers are never overwritten, automatic safety save, clear error messages.
+- The drawing engine restarts by itself instead of closing the window.
+
 ## v24 (December 2026)
 - Clip Studio style sub-tools for fill (other layers, enclose and fill, close gaps, reference and draft layers), selection (rectangle, ellipse, polyline, add/subtract/intersect), eyedropper, gradient, shapes, eraser and blender.
 - Vector strokes with editable control points, a vector eraser that cuts up to the intersection, and Smooth, Uniform pressure and Thin ends buttons.
